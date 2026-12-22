@@ -120,7 +120,6 @@ O jogo não usa imagens nem áudios prontos. Os únicos arquivos de terceiros s�
 | Sugestões de tema, mecânicas e nome, e os textos da história | `js/historia.js`, `js/config.js` |
 | Conquistas | `js/conquistas.js` |
 | Robô de teste (partidas automáticas para ajustar a dificuldade) | fora do repositório |
-| Redação da documentação | `README.md` |
 
 Nenhum gerador de imagens foi usado: tudo o que aparece na tela é desenhado pelo código.
 
