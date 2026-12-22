@@ -124,4 +124,4 @@ O jogo não usa imagens nem áudios prontos. Os únicos arquivos de terceiros s�
 
 Nenhum gerador de imagens foi usado: tudo o que aparece na tela é desenhado pelo código.
 
-**O que veio de mim:** a ideia do jogo e as mecânicas originais, os pontos-chave da história, as decisões de design e de balanceamento, a variedade de obstáculos, a escolha do estilo visual, os testes jogando e a revisão do que foi gerado.
+**O que veio de mim:** a ideia do jogo e as mecânicas originais, os pontos-chave da história, as decisões de design e de balanceamento, a variedade de obstáculos, a geração e escolha das imagens, os testes jogando e a revisão do que foi gerado.
