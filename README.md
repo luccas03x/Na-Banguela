@@ -78,17 +78,6 @@ Entregar no prazo e sem amassar os pacotes vale **3 estrelas** e uma gorjeta mai
 - `localStorage` para salvar o progresso
 - GitHub Pages para publicar o jogo
 
-## 🌐 Versão web
-
-O jogo inteiro roda no navegador, no computador ou no celular: é só abrir o [link do jogo](https://luccas03x.github.io/Na-Banguela/). No celular, fica melhor com a tela deitada. O progresso fica salvo só no navegador em que você jogou.
-
-## ▶️ Como executar
-
-Não precisa instalar nada:
-
-1. Baixe o repositório em **Code → Download ZIP** e extraia a pasta.
-2. Abra o arquivo `index.html` no navegador.
-
 ## 📁 Organização das pastas
 
 | Arquivo ou pasta | O que tem |
