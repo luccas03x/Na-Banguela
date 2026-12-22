@@ -21,6 +21,7 @@ button.principal { color: var(--cal); font-weight: 900; font-size: 20px; backgro
 button.principal:hover { background: #8c2419; }
 .acoes { display: flex; flex-wrap: wrap; gap: 12px; }
 
+.tela:focus { outline: none; }
 .tela { position: fixed; inset: 0; overflow-y: auto; padding: clamp(14px, 4vh, 44px) clamp(16px, 5vw, 64px); }
 .veu { display: grid; place-items: center; background: rgba(36, 26, 23, .5); }
 .cheia { background: #d9a24a; color: var(--tinta); display: flex; flex-direction: column; justify-content: safe center; align-items: center; gap: clamp(12px, 3vh, 26px); }
@@ -29,7 +30,7 @@ button.principal:hover { background: #8c2419; }
 #inicio { padding: 0; pointer-events: none; }
 .folheto { pointer-events: auto; position: absolute; left: clamp(16px, 5vw, 76px); top: 50%; translate: 0 -50%; rotate: -1.2deg; width: min(370px, calc(100vw - 32px)); max-height: 97vh; overflow-y: auto; background: var(--cal); border: 5px solid var(--tinta); border-radius: 3px 8px 4px 6px; outline: 2px solid var(--tinta); outline-offset: -14px; padding: clamp(20px, 4vh, 34px) 32px clamp(22px, 4vh, 34px); text-align: center; }
 #titulo { font-size: clamp(54px, 9vh + 18px, 104px); line-height: .82; }
-.folheto p { font-size: 18px; line-height: 1.25; margin: 10px 0 clamp(10px, 2.4vh, 20px); }
+.folheto p { text-wrap: balance; font-size: 18px; line-height: 1.25; margin: 10px 0 clamp(10px, 2.4vh, 20px); }
 .folheto .acoes { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; } .folheto button { padding: 7px 8px; } #btJogar, #btRota { grid-column: 1 / -1; } #btSemana { grid-column: 1 / -1; }
 .folheto .btSom { grid-column: 1 / -1; }
 .folheto small { display: block; font-weight: 400; font-size: 15px; }

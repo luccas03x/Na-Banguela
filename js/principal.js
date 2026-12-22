@@ -27,6 +27,10 @@ const PULO = ['Space', 'ArrowUp', 'KeyW'];
 addEventListener('keydown', (e) => {
   if (e.ctrlKey || e.metaKey || e.altKey) return;
   if (e.code === 'KeyM' && !e.repeat) { alternarSom(); return; }
+  // Enter sem nenhum botão marcado aciona o principal da tela
+  if (e.code === 'Enter' && !e.repeat && Telas.atual && document.activeElement === $('#' + Telas.atual)) {
+    const b = $(`#${Telas.atual} [data-foco]`); if (b) { e.preventDefault(); b.click(); return; }
+  }
   if (Telas.atual === 'interfone') {
     const s = { ArrowUp: [1, 0], ArrowDown: [-1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1] }[e.code];
     if (s) { e.preventDefault(); Telas.moverGrade(...s); }

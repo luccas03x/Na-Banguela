@@ -78,11 +78,23 @@ Entregar no prazo e sem amassar os pacotes vale **3 estrelas** e uma gorjeta mai
 - `localStorage` para salvar o progresso
 - GitHub Pages para publicar o jogo
 
+## 🌐 Versão web
+
+O jogo inteiro roda no navegador, no computador ou no celular: é só abrir o [link do jogo](https://luccas03x.github.io/Na-Banguela/). No celular, fica melhor com a tela deitada. O progresso fica salvo só no navegador em que você jogou.
+
+## ▶️ Como executar
+
+Não precisa instalar nada:
+
+1. Baixe o repositório em **Code → Download ZIP** e extraia a pasta.
+2. Abra o arquivo `index.html` no navegador.
+
 ## 📁 Organização das pastas
 
 | Arquivo ou pasta | O que tem |
 |---|---|
 | `index.html` | A página do jogo e as telas |
+| `icone.svg` e `icone.png` | O ícone da aba do navegador |
 | `css/estilo.css` | O visual dos menus e do placar |
 | `js/config.js` | Os números do jogo: física, fôlego, dias, perigos e presentes |
 | `js/mapa.js` | Geração da cidade: ladeiras, lojas, prédios e obstáculos |
@@ -109,18 +121,23 @@ O jogo não usa imagens nem áudios prontos. Os únicos arquivos de terceiros s�
 
 ## 🤖 Uso de IA no desenvolvimento
 
-**Foi utilizada IA neste projeto.** O código foi escrito com o **Claude** a partir das minhas escolhas, dos meus pedidos e dos meus testes.
+**Foi utilizada IA neste projeto.** O código foi escrito com o **Claude** (assistente de IA da Anthropic, modelo Claude Opus), a partir das minhas escolhas, dos meus pedidos e dos meus testes.
 
 | Para quê | Arquivos |
 |---|---|
-| Escrever a maior parte do código do jogo (física, fôlego, pedidos, interfone, perigos, telas e controles) | `js/*.js`, `index.html`, `css/estilo.css` |
+| Escrever o código do jogo (física, fôlego, pedidos, interfone, perigos, telas e controles) | `js/*.js`, `index.html`, `css/estilo.css` |
 | Geração da cidade por código (ladeiras e distância entre os obstáculos) | `js/mapa.js` |
 | Arte desenhada por código e efeito de xilogravura | `js/desenho.js`, `js/tinta.js`, `js/cartoes.js` |
 | Música e efeitos sonoros sintetizados por código | `js/som.js` |
-| Roteiro da história (a partir dos pontos definidos por mim) | `js/historia.js` |
+| Sugestões de tema, mecânicas e nome, e os textos da história | `js/historia.js`, `js/config.js` |
 | Conquistas | `js/conquistas.js` |
 | Robô de teste (partidas automáticas para ajustar a dificuldade) | fora do repositório |
+| Redação da documentação | `README.md` |
 
 Nenhum gerador de imagens foi usado: tudo o que aparece na tela é desenhado pelo código.
 
-**O que veio de mim:** a ideia do jogo e as mecânicas originais, os pontos-chave da história, as decisões de design e de balanceamento, a variedade de obstáculos, a geração e escolha das imagens, os testes jogando e a revisão do que foi gerado.
+**O que veio de mim:** a ideia de fazer um jogo de entregas, a escolha do tema da bicicleta e das mecânicas (fôlego, vários pedidos e interfone), as decisões de design e de balanceamento, as ideias das conquistas e do "Como jogar" na pausa, a mudança do estilo visual, a escolha do nome e os testes jogando.
+
+## 📄 Aviso
+
+Projeto acadêmico, sem fins comerciais. Porto Saíra, os moradores e as lojas são fictícios.

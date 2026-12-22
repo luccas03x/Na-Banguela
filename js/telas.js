@@ -7,8 +7,8 @@ const Telas = {
   mostrar(id) {
     document.querySelectorAll('.tela').forEach((t) => { t.hidden = t.id !== id; });
     this.atual = id;
-    if (id === 'interfone') document.activeElement.blur();   // nenhum morador começa marcado
-    else if (id) { const b = $(`#${id} [data-foco]`) || $(`#${id} button:not([disabled])`); if (b) b.focus({ preventScroll: true }); }
+    // O foco vai para a tela, não para um botão: nada aparece marcado, e Tab e Enter continuam funcionando
+    if (id) { const t = $('#' + id); t.tabIndex = -1; t.focus({ preventScroll: true }); }
     else if (document.activeElement) document.activeElement.blur();
   },
 
