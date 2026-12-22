@@ -117,10 +117,10 @@ O jogo não usa imagens nem áudios prontos. Os únicos arquivos de terceiros s�
 | Geração da cidade por código (ladeiras e distância entre os obstáculos) | `js/mapa.js` |
 | Arte desenhada por código e efeito de xilogravura | `js/desenho.js`, `js/tinta.js`, `js/cartoes.js` |
 | Música e efeitos sonoros sintetizados por código | `js/som.js` |
-| Sugestões de tema, mecânicas e nome, e os textos da história | `js/historia.js`, `js/config.js` |
+| Roteiro da história (a partir dos pontos definidos por mim) | `js/historia.js` |
 | Conquistas | `js/conquistas.js` |
 | Robô de teste (partidas automáticas para ajustar a dificuldade) | fora do repositório |
 
 Nenhum gerador de imagens foi usado: tudo o que aparece na tela é desenhado pelo código.
 
-**O que veio de mim:** a vontade de fazer um jogo de entregas diferente do Hora do Rush, a escolha do tema da bicicleta e do nome entre as opções sugeridas, o pedido de mudar o primeiro visual, que tinha muita cara de IA, as ideias de ter conquistas e o "Como jogar" na pausa, e os testes jogando. Foi nesses testes que percebi que os obstáculos eram poucos, difíceis de enxergar e de pular, e que o fôlego acabava rápido demais, o que levou aos ajustes da versão final.
+**O que veio de mim:** a ideia do jogo e as mecânicas originais, os pontos-chave da história, as decisões de design e de balanceamento, os nomes das bags, a geração e escolha das imagens, os testes jogando e a revisão do que foi gerado.
