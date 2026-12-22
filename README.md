@@ -113,7 +113,7 @@ O jogo não usa imagens nem áudios prontos. Os únicos arquivos de terceiros s�
 
 | Para quê | Arquivos |
 |---|---|
-| Escrever o código do jogo (física, fôlego, pedidos, interfone, perigos, telas e controles) | `js/*.js`, `index.html`, `css/estilo.css` |
+| Escrever a maior parte do código do jogo (física, fôlego, pedidos, interfone, perigos, telas e controles) | `js/*.js`, `index.html`, `css/estilo.css` |
 | Geração da cidade por código (ladeiras e distância entre os obstáculos) | `js/mapa.js` |
 | Arte desenhada por código e efeito de xilogravura | `js/desenho.js`, `js/tinta.js`, `js/cartoes.js` |
 | Música e efeitos sonoros sintetizados por código | `js/som.js` |
