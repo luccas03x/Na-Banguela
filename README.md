@@ -109,7 +109,7 @@ O jogo não usa imagens nem áudios prontos. Os únicos arquivos de terceiros s�
 
 ## 🤖 Uso de IA no desenvolvimento
 
-**Foi utilizada IA neste projeto.** O código foi escrito com o **Claude** (assistente de IA da Anthropic, modelo Claude Opus), a partir das minhas escolhas, dos meus pedidos e dos meus testes.
+**Foi utilizada IA neste projeto.** O código foi escrito com o **Claude** a partir das minhas escolhas, dos meus pedidos e dos meus testes.
 
 | Para quê | Arquivos |
 |---|---|
@@ -125,7 +125,3 @@ O jogo não usa imagens nem áudios prontos. Os únicos arquivos de terceiros s�
 Nenhum gerador de imagens foi usado: tudo o que aparece na tela é desenhado pelo código.
 
 **O que veio de mim:** a vontade de fazer um jogo de entregas diferente do Hora do Rush, a escolha do tema da bicicleta e do nome entre as opções sugeridas, o pedido de mudar o primeiro visual, que tinha muita cara de IA, as ideias de ter conquistas e o "Como jogar" na pausa, e os testes jogando. Foi nesses testes que percebi que os obstáculos eram poucos, difíceis de enxergar e de pular, e que o fôlego acabava rápido demais, o que levou aos ajustes da versão final.
-
-## 📄 Aviso
-
-Projeto acadêmico, sem fins comerciais. Porto Saíra, os moradores e as lojas são fictícios.
